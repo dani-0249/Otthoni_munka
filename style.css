@@ -2,14 +2,20 @@ body {
     font-family: inter, helvetica, arial;
     font-family: 'Neue Haas Grotesk Display Pro', sans-serif;
     font-size: 12pt;
-    background-color: rgb(20, 20, 20);
+    font-weight: 400;
+    /* background-color: rgb(20, 20, 20); */
+    /* background-color: rgba(28, 0, 54); */
+    /* background-image: url(images/hatter.png); */
+    /* background-color: rgba(217, 31, 17, 0.8); */
+    background-color: #121212;
     background-image: url(images/pdc\ logo.png);
-    background-blend-mode: difference;
+    background-blend-mode: color-dodge;
     background-attachment: fixed;
     background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
     /* color: rgb(255, 230, 0); */
     color: white;
-    max-width: auto;
     margin: auto;
     padding: 20px 100px;
     margin-top: 100px;
@@ -23,21 +29,27 @@ html {
 }
 
 a {
-    color: greenyellow;
+    /* color: #10b981; */
+    color: #d4af37;
 }
 
 h1 {
     font-size: 50pt;
     font-weight: 900;
-    backdrop-filter: blur(200px);
+    backdrop-filter: blur(1000px);
     padding: 20px;
+    corner-shape: squircle;
+    border-radius: 25px;
+    transition: 0.5s;
 }
 
 h2 {
     font-size: 25pt;
     font-weight: 900;
-    backdrop-filter: blur(200px);
+    backdrop-filter: blur(1000px);
     padding: 20px;
+    corner-shape: squircle;
+    border-radius: 25px;
 }
 
 li {
@@ -66,13 +78,15 @@ table tr td:first-child {
     /* background-color: rgba(10, 18, 35, 0.8); */
     backdrop-filter: blur(10px);
     padding: 20px;
+    /* background-color: rgba(20, 20, 20, 0.8); */
+    /* background-color: rgba(15, 23, 42, 0.7); */
     background-color: rgba(20, 20, 20, 0.8);
     border-left: solid 1px rgb(133, 133, 133);
     border-top: solid 1px rgb(133, 133, 133);
     border-right: solid 1px rgb(61, 61, 61);
     border-bottom: solid 1px rgb(61, 61, 61);
     corner-shape: squircle;
-    border-radius: 50px;
+    border-radius: 30px;
     margin: auto;
     height: auto !important;
     box-sizing: border-box;
@@ -115,7 +129,7 @@ img {
     height: 450px;
     /* margin-right: 40px; */
     corner-shape: squircle;
-    border-radius: 25px;
+    border-radius: 18px;
 }
 
 .menu {
@@ -135,7 +149,7 @@ img {
     border-bottom: solid 1px rgb(61, 61, 61);
     padding-left: 10px;
     corner-shape: squircle;
-    border-radius: 0 0 50px 50px;
+    border-radius: 0 0 30px 30px;
 }
 
 .menu:hover {
@@ -167,14 +181,14 @@ ul.menu {
     background-color: rgba(10, 18, 35, 0.8);
     backdrop-filter: blur(10px);
     border-left: solid 2px white;
-    padding-left: 10px;
+    padding: 20px;
     background-color: rgba(20, 20, 20, 0.8);
-    border-left: solid 3px rgb(133, 133, 133);
-    border-top: solid 3px rgb(133, 133, 133);
-    border-right: solid 3px rgb(61, 61, 61);
-    border-bottom: solid 3px rgb(61, 61, 61);
+    border-left: solid 1px rgb(133, 133, 133);
+    border-top: solid 1px rgb(133, 133, 133);
+    border-right: solid 1px rgb(61, 61, 61);
+    border-bottom: solid 1px rgb(61, 61, 61);
     corner-shape: squircle;
-    border-radius: 50px;
+    border-radius: 30px;
     transition: 0.5s;
 }
 
@@ -201,7 +215,7 @@ ul.menu {
     border-bottom: solid 1px rgb(61, 61, 61);
     /* padding-left: 10px; */
     corner-shape: squircle;
-    border-radius: 50px;
+    border-radius: 30px;
     margin: auto;
     height: auto !important;
     box-sizing: border-box;
@@ -213,77 +227,63 @@ ul.menu {
 
 /* hoverek a szponzoroknal */
 
-.ppower:hover {
-    color: rgba(255, 237, 0);
-    background-color: rgba(0, 72, 51, 0.8);
+.ppower:hover, .winmau:hover, .betmgm:hover, .ladbrokes:hover, .betvictor:hover, .betfred:hover, .jcasino:hover, .bsports:hover, .machine:hover, .mrvegas:hover {
     backdrop-filter: blur(10px);
     border-color: white;
 }
+
+.ppower:hover {
+    color: rgba(255, 237, 0);
+    background-color: rgba(0, 72, 51, 0.8);
+}
+
 .winmau:hover {
-    background-color: rgba(85, 15, 17, 0.8);
     color: white;
-    backdrop-filter: blur(10px);
-    border-color: white;
+    background-color: rgba(85, 15, 17, 0.8);
 }
 
 .betmgm:hover {
     color: rgba(242, 242, 242);
     background-color: rgba(178, 151, 96, 0.8);
-    backdrop-filter: blur(10px);
-    border-color: white;
 }
 
 .ladbrokes:hover {
     color: rgba(253, 240, 1);
     background-color: rgba(241, 31, 42, 0.8);
-    backdrop-filter: blur(10px);
-    border-color: white;
 }
 
 .betvictor:hover {
     color: rgba(44, 49, 61);
     background-color: rgba(66, 182, 231, 0.8);
-    backdrop-filter: blur(10px);
-    border-color: white;
 }
 
 .betfred:hover {
     color: white;
     background-color: rgba(0, 90, 153, 0.8);
-    backdrop-filter: blur(10px);
-    border-color: white;
 }
 
 .jcasino:hover {
     background-color: rgba(220, 9, 18, 0.8);
     color: white;
-    backdrop-filter: blur(10px);
-    border-color: white;
 }
 
 .bsports:hover {
     color: rgba(208, 233, 77);
     background-color: rgba(35, 0, 238, 0.8);
-    backdrop-filter: blur(10px);
-    border-color: white;
 }
 
 .machine:hover {
     color: white;
     background-color: rgba(33, 43, 89, 0.8);
-    backdrop-filter: blur(10px);
-    border-color: white;
 }
 
 .mrvegas:hover {
     color: rgba(169, 229, 154);
     background-color: rgba(30, 30, 30, 0.8);
-    backdrop-filter: blur(10px);
-    border-color: white;
 }
 
 .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img {
-    width: 40%;
+    width: 45%;
     max-width: 100%;   
     height: 450px;
     object-fit: cover;
@@ -307,6 +307,32 @@ ul.menu {
     background-color: rgba(255, 217, 0, 0.2);
 }
 
+.kartya {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.kartya .pdc {
+    flex: 1;
+    height: 700px;
+    overflow: auto;
+    box-sizing: border-box;
+}
+
+.kartya h2 {
+    backdrop-filter: none;
+    padding: 0;
+    border-radius: 0;
+}
+
+
+@media (max-width: 1200px) {
+    .kartya {
+        flex-direction: column;
+        object-fit: contain;
+    }
+}
 
 @media (max-width: 1080px) {
 
@@ -320,7 +346,7 @@ ul.menu {
 
     .menu {
         width: calc(100% - 80px);
-        border-radius: 0 0 18px 18px;
+        border-radius: 0 0 25px 25px;
     }
 
     .box, .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas, .pdc {
@@ -329,6 +355,7 @@ ul.menu {
         border-width: 2px;
         flex-direction: column;
         object-fit: contain;
+        gap: 5px;
     }
 
     .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img {
@@ -376,6 +403,7 @@ ul.menu {
         border-width: 2px;
         flex-direction: column;
         object-fit: contain;
+        gap: 0;
     }
 
     img {

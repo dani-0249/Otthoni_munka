@@ -26,7 +26,7 @@ html{
     scroll-padding-top: 100px;
 }
 
-.menü {
+.menu {
     color: rgba(249, 218, 74);
     padding: 20px;
     background-color: rgba(26, 45, 85, 0.2);
@@ -41,12 +41,12 @@ html{
     box-sizing: border-box;
 }
 
-.menü a {
+.menu a {
     color: rgb(13, 161, 253);
     color: white;
 }
 
-.menü li {
+.menu li {
     float: left;
     list-style-image: none;
     list-style-type: none;
@@ -56,7 +56,7 @@ html{
     transition: 0.5s;
 }
 
-ul.menü {
+ul.menu {
     margin: auto;
     padding: 20px;
     overflow: auto;
@@ -128,7 +128,7 @@ h2:hover {
     border-radius: 50px
 }
 
-.menü:hover{
+.menu:hover{
     background-color: rgba(217, 31, 17, 0.8);
     backdrop-filter: blur(200px);
     corner-shape: squircle;
