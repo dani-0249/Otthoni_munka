@@ -67,10 +67,10 @@ table tr td:first-child {
     backdrop-filter: blur(10px);
     padding: 20px;
     background-color: rgba(20, 20, 20, 0.8);
-    border-left: solid 3px rgb(133, 133, 133);
-    border-top: solid 3px rgb(133, 133, 133);
-    border-right: solid 3px rgb(61, 61, 61);
-    border-bottom: solid 3px rgb(61, 61, 61);
+    border-left: solid 1px rgb(133, 133, 133);
+    border-top: solid 1px rgb(133, 133, 133);
+    border-right: solid 1px rgb(61, 61, 61);
+    border-bottom: solid 1px rgb(61, 61, 61);
     corner-shape: squircle;
     border-radius: 50px;
     margin: auto;
@@ -130,9 +130,9 @@ img {
     width: calc(100% - 200px);
     box-sizing: border-box;
     transition: 0.5s;
-    border-left: solid 3px rgb(133, 133, 133);
-    border-right: solid 3px rgb(61, 61, 61);
-    border-bottom: solid 3px rgb(61, 61, 61);
+    border-left: solid 1px rgb(133, 133, 133);
+    border-right: solid 1px rgb(61, 61, 61);
+    border-bottom: solid 1px rgb(61, 61, 61);
     padding-left: 10px;
     corner-shape: squircle;
     border-radius: 0 0 50px 50px;
@@ -140,6 +140,7 @@ img {
 
 .menu:hover {
     backdrop-filter: blur(200px);
+    border-color: white;
 }
 
 .menu a {
@@ -194,10 +195,10 @@ ul.menu {
     padding: 20px;
     transition: 0.5s;
     background-color: rgba(20, 20, 20, 0.8);
-    border-left: solid 3px rgb(133, 133, 133);
-    border-top: solid 3px rgb(133, 133, 133);
-    border-right: solid 3px rgb(61, 61, 61);
-    border-bottom: solid 3px rgb(61, 61, 61);
+    border-left: solid 1px rgb(133, 133, 133);
+    border-top: solid 1px rgb(133, 133, 133);
+    border-right: solid 1px rgb(61, 61, 61);
+    border-bottom: solid 1px rgb(61, 61, 61);
     /* padding-left: 10px; */
     corner-shape: squircle;
     border-radius: 50px;
@@ -402,5 +403,11 @@ ul.menu {
 
     .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img {
         width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    body {
+        margin-top: 90px;
     }
 }
