@@ -17,15 +17,14 @@ body {
     /* color: rgb(255, 230, 0); */
     color: white;
     margin: auto;
-    padding: 20px 100px;
-    margin-top: 100px;
+    padding: 0 100px;
+    margin-top: 110px;
     box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 120px;
-    
+    scroll-padding-top: 117px;
 }
 
 a {
@@ -106,7 +105,7 @@ table tr td:first-child {
 }
 
 .box img {
-    width: 40%;
+    width: 45%;
     max-width: 100%;   
     height: 450px;
     object-fit: cover;
@@ -285,7 +284,7 @@ ul.menu {
 .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img {
     width: 45%;
     max-width: 100%;   
-    height: 450px;
+    height: 500px;
     object-fit: cover;
     float: right;
 }
@@ -301,6 +300,7 @@ ul.menu {
 .leiras {
     flex: 1;
     min-width: 0;
+    text-align: justify;
 }
 
 .nyert {
@@ -318,30 +318,85 @@ ul.menu {
     height: 700px;
     overflow: auto;
     box-sizing: border-box;
+    border-radius: 25px 0 0 25px;
 }
 
 .kartya h2 {
     backdrop-filter: none;
     padding: 0;
     border-radius: 0;
+    background: none;
+}
+
+footer {
+    border-top: solid 1px rgb(133, 133, 133);
+    border-left: solid 1px rgb(133, 133, 133);
+    border-right: solid 1px rgb(61, 61, 61);
+    corner-shape: squircle;
+    border-radius: 30px 30px 0 0;
+    padding: 20px;
+    transition: 0.5s;
+    background-image: url(images/hatter.png);
+    background-color: #121212;
+    background-blend-mode: luminosity;
+    text-align: center;
+    font-size: 13.5pt;
+}
+
+footer:hover {
+    backdrop-filter: blur(200px);
+    border-color: white;
+    letter-spacing: 10px;
+}
+
+#visszagomb {
+    transition: 0.5s;
+}
+
+#visszagomb:hover {
+    letter-spacing: 10px;
 }
 
 
-@media (max-width: 1200px) {
+@media (max-width: 1680px) {
+
+    html {
+        scroll-padding-top: 136px;
+    }
+}
+
+@media (max-width: 1600px) {
+
+    footer:hover {
+        color: #d4af37;
+        letter-spacing: normal;
+    }
+}
+
+@media (max-width: 1280px) {
+    
+    body {
+        margin-top: 120px;
+    }
+    
     .kartya {
         flex-direction: column;
         object-fit: contain;
+    }
+    
+    .kartya .pdc {
+        border-radius: 25px;
     }
 }
 
 @media (max-width: 1080px) {
 
     body {
-        padding: 40px 40px;
+        padding: 0 40px;
     }
 
     html {
-        scroll-padding-top: 140px;
+        scroll-padding-top: 136px;
     }
 
     .menu {
@@ -365,8 +420,8 @@ ul.menu {
 
 @media (max-width: 480px) {
     body {
-        padding: 10px 10px;
-        margin-top: 70px;
+        padding: 0 10px;
+        margin-top: 100px;
         font-size: 12pt;
     }
 
@@ -400,7 +455,7 @@ ul.menu {
     .box, .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas, .pdc {
         padding: 12px;
         border-radius: 25px;
-        border-width: 2px;
+        border-width: 1px;
         flex-direction: column;
         object-fit: contain;
         gap: 0;
@@ -436,6 +491,10 @@ ul.menu {
 
 @media (max-width: 420px) {
     body {
-        margin-top: 90px;
+        margin-top: 110px;
+    }
+
+    html {
+        scroll-padding-top: 130px;
     }
 }
