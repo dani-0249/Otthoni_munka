@@ -29,7 +29,8 @@ html {
 
 a {
     /* color: #10b981; */
-    color: #d4af37;
+    color: #d43737;
+    font-weight: 500;
 }
 
 h1 {
@@ -328,6 +329,10 @@ ul.menu {
     background: none;
 }
 
+.kartya a {
+    font-weight: 700;
+}
+
 footer {
     border-top: solid 1px rgb(133, 133, 133);
     border-left: solid 1px rgb(133, 133, 133);
@@ -341,6 +346,7 @@ footer {
     background-blend-mode: luminosity;
     text-align: center;
     font-size: 13.5pt;
+    font-weight: 500;
 }
 
 footer:hover {
@@ -351,6 +357,7 @@ footer:hover {
 
 #visszagomb {
     transition: 0.5s;
+    font-weight: 900;
 }
 
 #visszagomb:hover {
@@ -368,7 +375,7 @@ footer:hover {
 @media (max-width: 1600px) {
 
     footer:hover {
-        color: #d4af37;
+        color: #d43737;
         letter-spacing: normal;
     }
 }
