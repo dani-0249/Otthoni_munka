@@ -110,12 +110,49 @@ table tr td:first-child {
     max-width: 100%;   
     height: 450px;
     object-fit: cover;
-    float: right;
 }
 
 .box #leiras {
     flex: 1;
     min-width: 0;
+}
+
+.darts {
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    background-color: rgba(20, 20, 20, 0.8);
+    border-left: solid 1px rgb(133, 133, 133);
+    border-top: solid 1px rgb(133, 133, 133);
+    border-right: solid 1px rgb(61, 61, 61);
+    border-bottom: solid 1px rgb(61, 61, 61);
+    corner-shape: squircle;
+    border-radius: 30px;
+    margin: auto;
+    height: auto !important;
+    box-sizing: border-box;
+    align-items: flex-start;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 20px;
+    transition: 0.5s;
+
+    img {
+        width: 45%;
+        max-width: 100%;
+        height: 450px;
+        object-fit: cover;
+    }
+
+    #leiras {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+.darts:hover {
+    border-color: white;
+    background-color: rgba(75, 4, 4, 0.8);
 }
 
 .cim {
@@ -197,11 +234,6 @@ ul.menu {
     backdrop-filter: blur(10px);
     border-color: white;
     background-color: rgba(26, 45, 85, 0.8);
-}
-
-.pdc img {
-    max-height: 100px;
-    float: right;
 }
 
 .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas {
@@ -416,7 +448,7 @@ footer:hover {
         border-radius: 0 0 25px 25px;
     }
 
-    .box, .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas, .pdc {
+    .box, .darts, .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas, .pdc {
         padding: 12px;
         border-radius: 25px;
         border-width: 2px;
@@ -425,7 +457,7 @@ footer:hover {
         gap: 5px;
     }
 
-    .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img {
+    .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img, .darts img {
         width: 100%;
     }
 }
