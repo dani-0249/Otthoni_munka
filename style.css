@@ -3,10 +3,7 @@ body {
     font-family: 'Neue Haas Grotesk Display Pro', sans-serif;
     font-size: 12pt;
     font-weight: 400;
-    /* background-color: rgb(20, 20, 20); */
     /* background-color: rgba(28, 0, 54); */
-    /* background-image: url(images/hatter.png); */
-    /* background-color: rgba(217, 31, 17, 0.8); */
     background-color: #121212;
     background-image: url(images/pdc\ logo.png);
     background-blend-mode: color-dodge;
@@ -97,6 +94,11 @@ table tr td:first-child {
     flex-direction: row;
     gap: 20px;
     transition: 0.5s;
+
+    a {
+        font-weight: 700;
+        font-style: italic;
+    }
 }
 
 .box:hover {
@@ -148,6 +150,11 @@ table tr td:first-child {
     #leiras {
         flex: 1;
         min-width: 0;
+    }
+
+    a {
+        font-weight: 700;
+        font-style: italic;
     }
 }
 
@@ -234,7 +241,7 @@ ul.menu {
 .pdc:hover {
     backdrop-filter: blur(10px);
     border-color: white;
-    background-color: rgba(26, 45, 85, 0.8);
+    background-color: rgba(85, 26, 26, 0.8);
 }
 
 .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas {
@@ -257,6 +264,11 @@ ul.menu {
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
+
+    a {
+        font-weight: 700;
+        font-style: italic;
+    }
 }
 
 /* hoverek a szponzoroknal */
