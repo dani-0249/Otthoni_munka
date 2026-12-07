@@ -133,6 +133,7 @@ img {
 }
 
 .menu {
+    background-color: rgba(20, 20, 20, 0.5);
     padding: 20px;
     backdrop-filter: blur(10px);
     transition: 0.5s;
@@ -250,6 +251,10 @@ ul.menu {
 .ladbrokes:hover {
     color: rgba(253, 240, 1);
     background-color: rgba(241, 31, 42, 0.8);
+    
+    a {
+        color: white;
+    }
 }
 
 .betvictor:hover {
