@@ -61,13 +61,19 @@ ul.menu {
 }
 
 table, td, th {
-    border: 2px solid rgba(13, 20, 36);
+    border-bottom: 1px solid rgba(13, 20, 36);
     border-collapse: collapse;
     padding: 10px;
     text-align: center;
     table-layout: fixed;
     width: 100%;
     height: 100%;
+}
+
+table tr td:first-child {
+    text-align: left;
+    text-transform: uppercase;
+    font-weight: bold;
 }
 
 thead {
@@ -118,6 +124,12 @@ h2 {
 h2:hover {
     background-color: rgba(217, 31, 17, 0.8);
     backdrop-filter: blur(200px);
+}
+
+h3 {
+    margin-top: 10px;
+    font-size: 18pt;
+    text-transform: uppercase;
 }
 
 .menu:hover{
@@ -193,6 +205,7 @@ ul {
 
 .nyert {
     background-color: rgba(255, 217, 0, 0.2);
+    font-weight: 600;
 }
 
 /* tornák */
@@ -292,6 +305,11 @@ a:hover, .table:hover, .box:hover, .ppower:hover, .winmau:hover, .betmgm:hover, 
     padding: 20px;
     justify-content: space-between;
     transition: 0.5s;
+
+    h3 {
+        text-transform: none;
+        font-size: 14pt;
+    }
 }
 
 .kartya {

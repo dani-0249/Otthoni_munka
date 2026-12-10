@@ -4,7 +4,7 @@ body {
     font-size: 12pt;
     font-weight: 400;
     /* background-color: rgba(28, 0, 54); */
-    background-color: #121212;
+    background-color: #0f0808;
     background-image: url(images/pdc\ logo.png);
     background-blend-mode: color-dodge;
     background-attachment: fixed;
@@ -32,6 +32,7 @@ a {
 }
 
 h1 {
+    font-family: bebas neue;
     font-size: 50pt;
     font-weight: 900;
     backdrop-filter: blur(1000px);
@@ -42,12 +43,27 @@ h1 {
 }
 
 h2 {
-    font-size: 25pt;
+    font-family: bebas neue;
+    letter-spacing: 1px;
+    font-size: 30pt;
     font-weight: 900;
     backdrop-filter: blur(1000px);
     padding: 20px;
     corner-shape: squircle;
     border-radius: 25px;
+}
+
+h3 {
+    margin-top: 10px;
+    font-family: bebas neue;
+    letter-spacing: 1px;
+    font-size: 22pt;
+    transition: 0.5s;
+    font-weight: 400;
+}
+
+hr {
+    border-color: rgb(249, 74, 74);
 }
 
 li {
@@ -61,10 +77,19 @@ table, td, th {
     table-layout: fixed;
     width: 100%;
     height: 100%;
+    border-bottom: rgb(0, 0, 0) 1px solid;
+    
+    th {
+        font-family: bebas neue;
+        font-size: 20pt;
+        text-transform: uppercase;
+    }
 }
 
 table tr td:first-child {
     text-align: left;
+    text-transform: uppercase;
+    font-weight: bold;
 }
 
 .kiemelt {
@@ -78,11 +103,7 @@ table tr td:first-child {
     padding: 20px;
     /* background-color: rgba(20, 20, 20, 0.8); */
     /* background-color: rgba(15, 23, 42, 0.7); */
-    background-color: rgba(20, 20, 20, 0.8);
-    border-left: solid 1px rgb(133, 133, 133);
-    border-top: solid 1px rgb(133, 133, 133);
-    border-right: solid 1px rgb(61, 61, 61);
-    border-bottom: solid 1px rgb(61, 61, 61);
+    background-color: rgba(30, 0, 0, 0.8);
     corner-shape: squircle;
     border-radius: 30px;
     margin: auto;
@@ -94,11 +115,12 @@ table tr td:first-child {
     flex-direction: row;
     gap: 20px;
     transition: 0.5s;
-
+    
     a {
         font-weight: 700;
         font-style: italic;
     }
+    
 }
 
 .box:hover {
@@ -106,6 +128,10 @@ table tr td:first-child {
     color: rgb(255, 230, 0);
     backdrop-filter: blur(10px);
     border-color: white;
+    
+    h3 {
+        letter-spacing: 0;
+    }
 }
 
 .box img {
@@ -123,11 +149,7 @@ table tr td:first-child {
 .darts {
     backdrop-filter: blur(10px);
     padding: 20px;
-    background-color: rgba(20, 20, 20, 0.8);
-    border-left: solid 1px rgb(133, 133, 133);
-    border-top: solid 1px rgb(133, 133, 133);
-    border-right: solid 1px rgb(61, 61, 61);
-    border-bottom: solid 1px rgb(61, 61, 61);
+    background-color: rgba(30, 0, 0, 0.8);
     corner-shape: squircle;
     border-radius: 30px;
     margin: auto;
@@ -139,19 +161,19 @@ table tr td:first-child {
     flex-direction: row;
     gap: 20px;
     transition: 0.5s;
-
+    
     img {
         width: 45%;
         max-width: 100%;
         height: 500px;
         object-fit: cover;
     }
-
+    
     #leiras {
         flex: 1;
         min-width: 0;
     }
-
+    
     a {
         font-weight: 700;
         font-style: italic;
@@ -161,6 +183,10 @@ table tr td:first-child {
 .darts:hover {
     border-color: white;
     background-color: rgba(75, 4, 4, 0.8);
+    
+    h3 {
+        letter-spacing: 0;
+    }
 }
 
 .cim {
@@ -178,7 +204,7 @@ img {
 }
 
 .menu {
-    background-color: rgba(20, 20, 20, 0.5);
+    background-color: rgba(0, 0, 0, 0.5);
     padding: 20px;
     backdrop-filter: blur(10px);
     transition: 0.5s;
@@ -190,12 +216,10 @@ img {
     width: calc(100% - 200px);
     box-sizing: border-box;
     transition: 0.5s;
-    border-left: solid 1px rgb(133, 133, 133);
-    border-right: solid 1px rgb(61, 61, 61);
-    border-bottom: solid 1px rgb(61, 61, 61);
     padding-left: 10px;
     corner-shape: squircle;
     border-radius: 0 0 30px 30px;
+    box-shadow: 0 0 10px #d43737;
 }
 
 .menu:hover {
@@ -226,22 +250,26 @@ ul.menu {
 .pdc {
     background-color: rgba(10, 18, 35, 0.8);
     backdrop-filter: blur(10px);
-    border-left: solid 2px white;
     padding: 20px;
-    background-color: rgba(20, 20, 20, 0.8);
-    border-left: solid 1px rgb(133, 133, 133);
-    border-top: solid 1px rgb(133, 133, 133);
-    border-right: solid 1px rgb(61, 61, 61);
-    border-bottom: solid 1px rgb(61, 61, 61);
+    background-color: rgba(30, 0, 0, 0.8);
     corner-shape: squircle;
     border-radius: 30px;
     transition: 0.5s;
+
+    h3 {
+        font-size: 18pt;
+        margin-bottom: 8px;
+    }
 }
 
 .pdc:hover {
     backdrop-filter: blur(10px);
     border-color: white;
     background-color: rgba(85, 26, 26, 0.8);
+
+    h3 {
+        letter-spacing: 0;
+    }
 }
 
 .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas {
@@ -249,11 +277,7 @@ ul.menu {
     backdrop-filter: blur(10px);
     padding: 20px;
     transition: 0.5s;
-    background-color: rgba(20, 20, 20, 0.8);
-    border-left: solid 1px rgb(133, 133, 133);
-    border-top: solid 1px rgb(133, 133, 133);
-    border-right: solid 1px rgb(61, 61, 61);
-    border-bottom: solid 1px rgb(61, 61, 61);
+    background-color: rgba(30, 0, 0, 0.8);
     /* padding-left: 10px; */
     corner-shape: squircle;
     border-radius: 30px;
@@ -276,6 +300,10 @@ ul.menu {
 .ppower:hover, .winmau:hover, .betmgm:hover, .ladbrokes:hover, .betvictor:hover, .betfred:hover, .jcasino:hover, .bsports:hover, .machine:hover, .mrvegas:hover {
     backdrop-filter: blur(10px);
     border-color: white;
+
+    h3 {
+        letter-spacing: 0;
+    }
 }
 
 .ppower:hover {
@@ -303,8 +331,8 @@ ul.menu {
 }
 
 .betvictor:hover {
-    color: rgba(44, 49, 61);
-    background-color: rgba(66, 182, 231, 0.8);
+    background-color: rgba(44, 49, 61, 0.8);
+    color: rgba(66, 182, 231);
 }
 
 .betfred:hover {
@@ -319,7 +347,7 @@ ul.menu {
 
 .bsports:hover {
     color: rgba(208, 233, 77);
-    background-color: rgba(35, 0, 238, 0.8);
+    background-color: rgba(19, 0, 128, 0.8);
 }
 
 .machine:hover {
@@ -356,6 +384,7 @@ ul.menu {
 
 .nyert {
     background-color: rgba(255, 217, 0, 0.2);
+    font-weight: 600;
 }
 
 .kartya {
@@ -384,9 +413,6 @@ ul.menu {
 }
 
 footer {
-    border-top: solid 1px rgb(133, 133, 133);
-    border-left: solid 1px rgb(133, 133, 133);
-    border-right: solid 1px rgb(61, 61, 61);
     corner-shape: squircle;
     border-radius: 30px 30px 0 0;
     padding: 20px;
@@ -397,6 +423,7 @@ footer {
     text-align: center;
     font-size: 13.5pt;
     font-weight: 500;
+    box-shadow: 0 0 10px #d43737;
 }
 
 footer:hover {
@@ -492,6 +519,10 @@ footer:hover {
 
     h2 {
         font-size: 16pt;
+    }
+
+    h3 {
+        font-size: 14pt;
     }
 
     .menu {
