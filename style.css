@@ -205,6 +205,7 @@ img {
 
 .menu {
     background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.5);
     padding: 20px;
     backdrop-filter: blur(10px);
     transition: 0.5s;

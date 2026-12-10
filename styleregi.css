@@ -198,7 +198,7 @@ ul {
     transition: 0.5s;
 }
 
-.kép:hover {
+.kep:hover {
     corner-shape: squricle;
     border-radius: 12.5px;
 }
