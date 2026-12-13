@@ -148,10 +148,10 @@ ul {
 }
 
 .box {
-    color: color;
+    color: rgb(255, 230, 0);;
     height: auto;
     margin: auto;
-    background-color: rgb(50, 54, 142, 0.8);
+    background-color: rgba(28, 0, 54, 0.8);
     backdrop-filter: blur(10px);
     padding: 20px;
     transition: 0.5s;
@@ -165,6 +165,21 @@ ul {
 }
 
 .darts {
+    color: white;
+    background-color: rgba(75, 4, 4, 0.8);
+    transition: 0.5s;
+    backdrop-filter: blur(10px);
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+
+    a {
+        font-weight: 700;
+        font-style: italic;
+    }
+}
+
+.kezdetek {
     color: white;
     background-color: rgba(75, 4, 4, 0.8);
     transition: 0.5s;
@@ -226,7 +241,7 @@ ul {
     }
 }
 
-.ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img, .darts img {
+.ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img, .darts img, .kezdetek img {
     width: 45%;
     max-width: 100%;   
     height: 500px;
@@ -234,7 +249,7 @@ ul {
     float: right;
 }
 
-a:hover, .table:hover, .box:hover, .ppower:hover, .winmau:hover, .betmgm:hover, .ladbrokes:hover, .betvictor:hover, .betfred:hover, .jcasino:hover, .bsports:hover, .machine:hover, .mrvegas:hover, .pdc:hover, .darts:hover {
+a:hover, .table:hover, .box:hover, .ppower:hover, .winmau:hover, .betmgm:hover, .ladbrokes:hover, .betvictor:hover, .betfred:hover, .jcasino:hover, .bsports:hover, .machine:hover, .mrvegas:hover, .pdc:hover, .darts:hover, .kezdetek:hover {
     transform: scale(1.025);
     backdrop-filter: blur(200px);
 }
@@ -404,7 +419,7 @@ footer:hover {
         width: calc(100% - 80px);
     }
 
-    .box, .darts, .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas, .pdc {
+    .box, .darts, .kezdetek, .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas, .pdc {
         padding: 12px;
         border-width: 2px;
         flex-direction: column;
@@ -412,7 +427,7 @@ footer:hover {
         gap: 5px;
     }
 
-    .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img, .darts img {
+    .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img, .darts img, .kezdetek img {
         width: 100%;
     }
 }
@@ -450,7 +465,7 @@ footer:hover {
         padding: 8px 10px;
     }
 
-    .box, .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas, .pdc {
+    .box, .darts, .kezdetek, .ppower, .winmau, .betmgm, .ladbrokes, .betvictor, .betfred, .jcasino, .bsports, .machine, .mrvegas, .pdc {
         padding: 12px;
         border-width: 1px;
         flex-direction: column;
@@ -481,7 +496,7 @@ footer:hover {
         width: 100%;
   }
 
-    .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img {
+    .ppower img, .winmau img, .betmgm img, .ladbrokes img, .betvictor img, .betfred img, .jcasino img, .bsports img, .machine img, .mrvegas img, .box img .darts img, .kezdetek img {
         width: 100%;
     }
 }
